@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/el1teharp521/devops-ci-app"
+app_tag: "61321d4c0da44c74756144771eed8c5dd19e18f5"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
